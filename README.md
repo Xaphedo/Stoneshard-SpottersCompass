@@ -1,4 +1,4 @@
-# Stoneshard-SpottersCompass
+# Spotter's Compass
 A Stoneshard mod that adds cardinal directions to "is spotted" and "Enemy!" messages
 
 ## Requirements
