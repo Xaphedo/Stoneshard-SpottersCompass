@@ -1,0 +1,7 @@
+{
+  "defaultBarkMode": 0,
+  "defaultLogMode": 0,
+  "followUpDelaySeconds": 1.6,
+  "settingsIniFile": "spco_settings.ini",
+  "settingsIniSection": "SpottersCompass"
+}
