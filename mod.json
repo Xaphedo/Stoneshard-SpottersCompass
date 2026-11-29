@@ -1,8 +1,0 @@
-{
-  "id": "spotterscompass",
-  "name": "Spotter's Compass",
-  "version": "2.0.0.0",
-  "author": "Xaphedo",
-  "description": "Adds cardinal directions to enemy spotted logs and combat interruption barks.",
-  "stoneforge": "latest"
-}
